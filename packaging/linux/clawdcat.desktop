@@ -1,8 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Clawd Cat
-Comment=A pixel cat that shows what Claude Code is doing (unofficial fan project)
-Exec=ClawdCat
-Icon=clawdcat
-Terminal=false
-Categories=Utility;
