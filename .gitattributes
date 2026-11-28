@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.desktop text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.png binary
+*.ico binary
+*.wav binary

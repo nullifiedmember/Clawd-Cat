@@ -1,0 +1,13 @@
+.venv/
+build/
+dist/
+build_qt/
+dist_qt/
+release/
+selftest/
+__pycache__/
+build_broken.bat.txt
+*.zip
+preview_*.png
+src/
+build.ps1
