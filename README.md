@@ -4,7 +4,7 @@
 
 **A silly little pixel cat for your desktop. It naps while Claude Code naps.**
 
-![Clawd Cat sleeping, typing, celebrating and being petted](docs/gifs/0_all_in_one.gif)
+<img src="docs/gifs/0_all_in_one.gif" alt="Clawd Cat sleeping, typing, celebrating and being petted" width="540">
 
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-da7757)
 ![Beta](https://img.shields.io/badge/status-beta-b85a44)
@@ -21,21 +21,21 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/gifs/1_sleeping.gif" alt="Sleeping cat" width="200"><br>
+      <img src="docs/gifs/1_sleeping.gif" alt="Sleeping cat" width="270"><br>
       <b>😴 Nap time</b><br>Claude is idle, so the cat sleeps.
     </td>
     <td align="center" width="50%">
-      <img src="docs/gifs/2_working_with_kittens.gif" alt="Cat typing on a laptop next to two kittens" width="380"><br>
+      <img src="docs/gifs/2_working_with_kittens.gif" alt="Cat typing on a laptop next to two kittens" width="270"><br>
       <b>💻 Hard at work</b><br>Claude is busy. Each running subagent brings a kitten.
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="docs/gifs/3_done.gif" alt="Happy cat saying Done" width="200"><br>
+      <img src="docs/gifs/3_done.gif" alt="Happy cat saying Done" width="270"><br>
       <b>🎉 Done!</b><br>A task longer than 20 seconds is finished. Meow!
     </td>
     <td align="center">
-      <img src="docs/gifs/4_petting.gif" alt="Petted cat with hearts" width="240"><br>
+      <img src="docs/gifs/4_petting.gif" alt="Petted cat with hearts" width="270"><br>
       <b>🥰 Pet me</b><br>Click the cat for a purr bubble and hearts.
     </td>
   </tr>
