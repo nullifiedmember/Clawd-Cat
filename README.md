@@ -99,9 +99,6 @@ pyinstaller --noconfirm clawdcat.spec
 
 ## 💛 Credits
 
-- Default meow: "Meow of a Siamese cat" by freemaster2, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav).
-- Built with [Qt for Python (PySide6)](https://doc.qt.io/qtforpython/), LGPL.
-
 > **Unofficial fan project.** Not made, endorsed or supported by Anthropic. "Claude" and "Clawd" belong to Anthropic.
 
 <div align="center">
