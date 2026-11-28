@@ -48,8 +48,7 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          Copy-Item README.md README.txt
-          Compress-Archive -Path dist\ClawdCat.exe, README.txt -DestinationPath "ClawdCat-${{ matrix.name }}.zip"
+          Compress-Archive -Path dist\ClawdCat.exe -DestinationPath "ClawdCat-${{ matrix.name }}.zip"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -65,5 +64,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view "${{ github.ref_name }}" >/dev/null 2>&1 || \
-            gh release create "${{ github.ref_name }}" --prerelease --title "Clawd Cat ${{ github.ref_name }}" --notes "Unofficial fan project. See README."
+            gh release create "${{ github.ref_name }}" --prerelease --title "Clawd Cat ${{ github.ref_name }}" --notes "Unofficial fan project, not made or endorsed by Anthropic. Windows 10/11. Unzip and run ClawdCat.exe. Built with Qt for Python (PySide6), LGPL."
           gh release upload "${{ github.ref_name }}" ClawdCat-${{ matrix.name }}.* --clobber
